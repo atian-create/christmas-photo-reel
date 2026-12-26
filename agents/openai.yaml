@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿甜的圣诞写真复刻"
+  short_description: "从参考视频和一张人像出发，完成圣诞换装、直闪定格与卡点剪辑"
+  default_prompt: "用 $christmas-photo-reel 分析我的参考视频，先给三版可选提示词，选好再做两套圣诞写真。"

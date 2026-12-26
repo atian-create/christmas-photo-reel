@@ -1,0 +1,14 @@
+[
+  {"pose": "指尖碰唇", "clip": "red", "start": 0, "shutter": 28, "still": 33, "end": 51, "fx": "iris", "source_start": 0, "source_pick": 24},
+  {"pose": "贴脸回望", "clip": "red", "start": 51, "shutter": 81, "still": 86, "end": 104, "fx": "iris", "source_start": 27, "source_pick": 48},
+  {"pose": "托腮", "clip": "red", "start": 104, "shutter": 136, "still": 142, "end": 164, "fx": "iris", "source_start": 49, "source_pick": 56},
+  {"pose": "摊手", "clip": "red", "start": 164, "shutter": 194, "still": 201, "end": 218, "fx": "iris", "source_start": 57, "source_pick": 78},
+  {"pose": "扶耳眨眼", "clip": "red", "start": 218, "shutter": 250, "still": 255, "end": 275, "fx": "iris", "source_start": 79, "source_pick": 97},
+  {"pose": "收手忍笑", "clip": "red", "start": 275, "shutter": 301, "still": 307, "end": 331, "fx": "iris", "source_start": 100, "source_pick": 119},
+  {"pose": "雪中点唇", "clip": "green", "start": 331, "shutter": 359, "still": 361, "end": 381, "fx": "flash", "source_start": 21, "source_pick": 54},
+  {"pose": "掌心贴颊", "clip": "green", "start": 381, "shutter": 402, "still": 406, "end": 425, "fx": "flip", "source_start": 76, "source_pick": 100},
+  {"pose": "翻腕摊手", "clip": "green", "start": 425, "shutter": 447, "still": 453, "end": 473, "fx": "sweepR", "source_start": 126, "source_pick": 151},
+  {"pose": "换手摊掌", "clip": "green", "start": 473, "shutter": 499, "still": 506, "end": 524, "fx": "sweepL", "source_start": 164, "source_pick": 188},
+  {"pose": "拢发闭眼笑", "clip": "green", "start": 524, "shutter": 555, "still": 562, "end": 580, "fx": "iris", "source_start": 211, "source_pick": 246},
+  {"pose": "歪头笑收尾", "clip": "green", "start": 580, "shutter": 598, "still": 604, "end": 630, "fx": "film", "source_start": 323, "source_pick": 353}
+]
